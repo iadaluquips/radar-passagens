@@ -1936,14 +1936,14 @@
    "fonte": "google"
   },
   "FLN-RIO|2027-01": {
-   "preco": 568,
-   "ida": "2027-01-28",
-   "volta": "2027-02-03",
+   "preco": 765,
+   "ida": "2027-01-27",
+   "volta": "2027-02-01",
    "de": "FLN",
    "para": "GIG",
-   "cia": "G3",
+   "cia": "AD",
    "escalas": 1,
-   "link": "https://www.aviasales.com/search/FLN2801RIO03021?t=G318011301001801150800000345FLNCGHGIG18016344001801653900000325GIGCGHFLN_43419bea6859d36c4a76958357a845fa_7905&search_date=24112026&expected_price_uuid=01a20dfd-219e-8040-67e8-539af8cf41d3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=frJosWWVy7dUq3gLC0bsHw&expected_price_source=share&expected_price_currency=brl&expected_price=568",
+   "link": "https://www.aviasales.com/search/FLN2701RIO01021?t=AD18010377001801053600000265FLNVCPGIG18014748001801492500000295GIGVCPFLN_3ae6875a190989f1decb0979dff8942f_11309&search_date=30112026&expected_price_uuid=01a22d79-9429-8040-ac02-5e0c6887ab3e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FX5E5RXf3o9_BSpQhgGNJQ&expected_price_source=share&expected_price_currency=brl&expected_price=765",
    "confirmado": false,
    "em": "2026-12-01",
    "cidade": ""
@@ -2469,7 +2469,7 @@
  "telegram_ok": true,
  "iniciado": "2026-11-14",
  "atualizado": "2026-12-01",
- "atualizado_em": "2026-12-01T12:25:32.899Z",
+ "atualizado_em": "2026-12-01T22:51:07.004Z",
  "base": {
   "FLN-SHA|2026-12": {
    "media": 12250,
@@ -2569,11 +2569,11 @@
  "descartado": {},
  "google": {
   "mes": "2026-12",
-  "usadas": 2
+  "usadas": 4
  },
  "status": {
   "tp": {
-   "em": "2026-12-01T12:25:18.857Z",
+   "em": "2026-12-01T22:50:45.627Z",
    "ok": true,
    "consultas": 47,
    "falhas": 0,
@@ -2581,7 +2581,7 @@
    "erro": ""
   },
   "google": {
-   "em": "2026-12-01T12:25:32.897Z",
+   "em": "2026-12-01T22:51:07.002Z",
    "ok": false,
    "erro": "SerpApi: Google Flights hasn't returned any results for this query."
   }
