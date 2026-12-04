@@ -1666,7 +1666,8 @@
    "2026-11-21": 1527,
    "2026-11-22": 1527,
    "2026-11-23": 1527,
-   "2026-11-24": 1527
+   "2026-11-24": 1527,
+   "2026-12-04": 1713
   },
   "FLN-RIO|2027-10": {
    "2026-11-26": 748
@@ -1762,14 +1763,14 @@
    "cidade": ""
   },
   "FLN-RIO|2027-02": {
-   "preco": 669,
+   "preco": 672,
    "ida": "2027-02-15",
    "volta": "2027-02-25",
    "de": "FLN",
    "para": "GIG",
    "cia": "G3",
    "escalas": 0,
-   "link": "https://www.aviasales.com/search/FLN1502RIO25021?t=G318027225001802727900000090FLNGIG18035481001803553500000090GIGFLN_aae4f0b0d525a76a2c191afbeb1ae71a_9782&search_date=04122026&expected_price_uuid=01a24053-13bb-8030-a4fd-fa90b650ad23&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=i5Y9u1wmXIOFwASkedXuQg&expected_price_source=share&expected_price_currency=brl&expected_price=669",
+   "link": "https://www.aviasales.com/search/FLN1502RIO25021?t=G318027225001802727900000090FLNGIG18035481001803553500000090GIGFLN_aae4f0b0d525a76a2c191afbeb1ae71a_9782&search_date=04122026&expected_price_uuid=01a24053-13bb-8030-a4fd-fa90b650ad23&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=i5Y9u1wmXIOFwASkedXuQg&expected_price_source=share&expected_price_currency=brl&expected_price=672",
    "confirmado": false,
    "em": "2026-12-04",
    "cidade": ""
@@ -1856,14 +1857,14 @@
    "fonte": "google"
   },
   "FLN-SCL|2027-01": {
-   "preco": 1951,
+   "preco": 1962,
    "ida": "2027-01-02",
    "volta": "2027-01-10",
    "de": "FLN",
    "para": "SCL",
    "cia": "JA",
    "escalas": 0,
-   "link": "https://www.aviasales.com/search/FLN0201SCL10011?t=JA17988870001798900500000225FLNSCL17995988401799610900000201SCLFLN_3c88f9ac995aab74a931ee6eead676e8_28524&search_date=04122026&expected_price_uuid=01a23e5f-e4b1-8030-e946-651fd6bf2fe3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9k0rS4tC9AD77NWjcb9QLg&expected_price_source=share&expected_price_currency=brl&expected_price=1951",
+   "link": "https://www.aviasales.com/search/FLN0201SCL10011?t=JA17988870001798900500000225FLNSCL17995988401799610900000201SCLFLN_3c88f9ac995aab74a931ee6eead676e8_28524&search_date=04122026&expected_price_uuid=01a23e5f-e4b1-8030-e946-651fd6bf2fe3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9k0rS4tC9AD77NWjcb9QLg&expected_price_source=share&expected_price_currency=brl&expected_price=1962",
    "confirmado": false,
    "em": "2026-12-04",
    "cidade": ""
@@ -2396,22 +2397,17 @@
    "fonte": "google"
   },
   "FLN-MCZ|2027-09": {
-   "preco": 1527,
-   "ida": "2027-09-14",
-   "volta": "2027-09-24",
+   "preco": 1713,
+   "ida": "2027-09-10",
+   "volta": "2027-09-17",
    "de": "FLN",
    "para": "MCZ",
-   "cia": "",
-   "ciaNome": "Gol",
-   "escalas": 2,
-   "link": null,
-   "confirmado": true,
-   "faixa": [
-    1550,
-    3000
-   ],
-   "em": "2026-11-24",
-   "fonte": "google"
+   "cia": "G3",
+   "escalas": 1,
+   "link": "https://www.aviasales.com/search/FLN1009MCZ17091?t=G318206028001820626200000390FLNGRUMCZ18211539001821175200000355MCZGRUFLN_29d503a4611766fd642bea5bee6b12a6_24994&search_date=04122026&expected_price_uuid=01a24178-b8bc-8040-2497-09c85bc045f8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AizKcm7gl-tCHh-7JRN8iA&expected_price_source=share&expected_price_currency=brl&expected_price=1713",
+   "confirmado": false,
+   "em": "2026-12-04",
+   "cidade": ""
   },
   "FLN-RIO|2027-10": {
    "preco": 748,
@@ -2487,7 +2483,7 @@
  "telegram_ok": true,
  "iniciado": "2026-11-14",
  "atualizado": "2026-12-04",
- "atualizado_em": "2026-12-04T11:10:23.390Z",
+ "atualizado_em": "2026-12-04T21:59:50.653Z",
  "base": {
   "FLN-SHA|2026-12": {
    "media": 12250,
@@ -2587,19 +2583,19 @@
  "descartado": {},
  "google": {
   "mes": "2026-12",
-  "usadas": 16
+  "usadas": 18
  },
  "status": {
   "tp": {
-   "em": "2026-12-04T11:10:07.536Z",
+   "em": "2026-12-04T21:59:29.353Z",
    "ok": true,
    "consultas": 47,
    "falhas": 0,
-   "precos": 6,
+   "precos": 7,
    "erro": ""
   },
   "google": {
-   "em": "2026-12-04T11:10:23.388Z",
+   "em": "2026-12-04T21:59:50.651Z",
    "ok": false,
    "erro": "SerpApi: Google Flights hasn't returned any results for this query."
   }
