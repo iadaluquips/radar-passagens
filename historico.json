@@ -948,7 +948,7 @@
    "2026-12-05": 685,
    "2026-12-06": 685,
    "2026-12-07": 685,
-   "2026-12-08": 745
+   "2026-12-08": 719
   },
   "FLN-SHA|2027-01": {
    "2026-11-16": 12324,
@@ -1986,14 +1986,14 @@
    "fonte": "google"
   },
   "FLN-RIO|2027-01": {
-   "preco": 745,
-   "ida": "2027-01-20",
-   "volta": "2027-01-27",
+   "preco": 719,
+   "ida": "2027-01-27",
+   "volta": "2027-02-02",
    "de": "FLN",
    "para": "GIG",
    "cia": "G3",
    "escalas": 1,
-   "link": "https://www.aviasales.com/search/FLN2001RIO27011?t=G318004230001800487200001070FLNBSBGIG18010599001801074300000240GIGCGHFLN_a63deb4958150e41e88a7f60520f5dd0_10877&search_date=03122026&expected_price_uuid=01a23db8-8bb8-8040-671b-5ca2f28c748a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FARjbPCVv9lnaGkKPYaF-g&expected_price_source=share&expected_price_currency=brl&expected_price=745",
+   "link": "https://www.aviasales.com/search/FLN2701RIO02021?t=G318010365001801064400000465FLNCGHGIG18015912001801608900000295GIGBSBFLN_4c71605b978d5d8034a0afee6c01d641_10375&search_date=08122026&expected_price_uuid=01a25714-d41f-8040-6b4a-16c66516a0f7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BY948WMA-OrTaWVyd3OM1g&expected_price_source=share&expected_price_currency=brl&expected_price=719",
    "confirmado": false,
    "em": "2026-12-08",
    "cidade": ""
@@ -2509,7 +2509,7 @@
  "telegram_ok": true,
  "iniciado": "2026-11-14",
  "atualizado": "2026-12-08",
- "atualizado_em": "2026-12-08T11:09:55.629Z",
+ "atualizado_em": "2026-12-08T22:04:42.659Z",
  "base": {
   "FLN-SHA|2026-12": {
    "media": 12250,
@@ -2609,11 +2609,11 @@
  "descartado": {},
  "google": {
   "mes": "2026-12",
-  "usadas": 34
+  "usadas": 36
  },
  "status": {
   "tp": {
-   "em": "2026-12-08T11:09:39.204Z",
+   "em": "2026-12-08T22:04:23.976Z",
    "ok": true,
    "consultas": 47,
    "falhas": 0,
@@ -2621,7 +2621,7 @@
    "erro": ""
   },
   "google": {
-   "em": "2026-12-08T11:09:55.628Z",
+   "em": "2026-12-08T22:04:42.657Z",
    "ok": false,
    "erro": "SerpApi: Google Flights hasn't returned any results for this query."
   }
