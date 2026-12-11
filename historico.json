@@ -549,7 +549,8 @@
    "2026-11-26": 1473,
    "2026-11-27": 1478,
    "2026-11-28": 1654,
-   "2026-11-29": 1463
+   "2026-11-29": 1463,
+   "2026-12-11": 1733
   },
   "FLN-SCL|2027-01": {
    "2026-11-15": 1719,
@@ -1896,22 +1897,17 @@
    "fonte": "google"
   },
   "FLN-SCL|2026-12": {
-   "preco": 1463,
-   "ida": "2026-12-22",
-   "volta": "2027-01-01",
+   "preco": 1733,
+   "ida": "2026-12-30",
+   "volta": "2027-01-05",
    "de": "FLN",
    "para": "SCL",
-   "cia": "",
-   "ciaNome": "JetSMART",
-   "escalas": 1,
-   "link": null,
-   "confirmado": true,
-   "faixa": [
-    1250,
-    1950
-   ],
-   "em": "2026-11-29",
-   "fonte": "google"
+   "cia": "H2",
+   "escalas": 0,
+   "link": "https://www.aviasales.com/search/FLN3012SCL05011?t=H217986386001798652400000230FLNSCL17991668401799178900000201SCLFLN_1789fa739b3cede08a73db6ace5d7070_24942&search_date=11122026&expected_price_uuid=01a266b8-20fd-8040-a500-3ac94581d21f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lzdnMJFdjt7atMrKjwHSNQ&expected_price_source=share&expected_price_currency=brl&expected_price=1733",
+   "confirmado": false,
+   "em": "2026-12-11",
+   "cidade": ""
   },
   "FLN-SCL|2027-01": {
    "preco": 1759,
@@ -2523,7 +2519,7 @@
  "telegram_ok": true,
  "iniciado": "2026-11-14",
  "atualizado": "2026-12-11",
- "atualizado_em": "2026-12-11T11:44:40.235Z",
+ "atualizado_em": "2026-12-11T22:16:26.028Z",
  "base": {
   "FLN-SHA|2026-12": {
    "media": 12250,
@@ -2623,11 +2619,11 @@
  "descartado": {},
  "google": {
   "mes": "2026-12",
-  "usadas": 46
+  "usadas": 48
  },
  "status": {
   "tp": {
-   "em": "2026-12-11T11:44:20.817Z",
+   "em": "2026-12-11T22:15:49.735Z",
    "ok": true,
    "consultas": 47,
    "falhas": 0,
@@ -2635,7 +2631,7 @@
    "erro": ""
   },
   "google": {
-   "em": "2026-12-11T11:44:40.234Z",
+   "em": "2026-12-11T22:16:26.027Z",
    "ok": false,
    "erro": "SerpApi: Google Flights hasn't returned any results for this query."
   }
