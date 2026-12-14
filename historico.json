@@ -1845,21 +1845,17 @@
  },
  "ofertas": {
   "FLN-RIO|2026-12": {
-   "preco": 1261,
-   "ida": "2026-12-31",
-   "volta": "2027-01-08",
+   "preco": 1287,
+   "ida": "2026-12-24",
+   "volta": "2026-12-30",
    "de": "FLN",
-   "para": "SDU",
+   "para": "GIG",
    "cia": "G3",
-   "escalas": 1,
-   "link": "https://www.aviasales.com/search/FLN3112RIO08011?t=G317987391001798754100000250FLNCGHSDU17994057001799417100000190SDUCGHFLN_fbc352f29786fa7feff7e6f575f6e042_12541&search_date=07122026&expected_price_uuid=01a2525f-ca18-8030-2072-72dad4da4edf&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sjqSK4b5V0SDUhbeQT8oug&expected_price_source=share&expected_price_currency=brl&expected_price=857",
-   "confirmado": true,
+   "escalas": 0,
+   "link": "https://www.aviasales.com/search/FLN2412RIO30121?t=G317981355001798140900000090FLNGIG17986167001798623000000105GIGFLN_8e040dd7aadd39909835077a7548fd19_18589&search_date=12122026&expected_price_uuid=01a26858-dbcf-8040-2764-69ab4ae28c09&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WwWOtQf-bXEyx1evse1XvA&expected_price_source=share&expected_price_currency=brl&expected_price=1287",
+   "confirmado": false,
    "em": "2026-12-14",
-   "cidade": "",
-   "faixa": [
-    1100,
-    1900
-   ]
+   "cidade": ""
   },
   "FLN-RIO|2027-02": {
    "preco": 582,
@@ -2551,7 +2547,7 @@
  "telegram_ok": true,
  "iniciado": "2026-11-14",
  "atualizado": "2026-12-14",
- "atualizado_em": "2026-12-14T12:01:48.524Z",
+ "atualizado_em": "2026-12-14T22:18:43.256Z",
  "base": {
   "FLN-SHA|2026-12": {
    "media": 12250,
@@ -2656,11 +2652,11 @@
  },
  "google": {
   "mes": "2026-12",
-  "usadas": 59
+  "usadas": 61
  },
  "status": {
   "tp": {
-   "em": "2026-12-14T12:01:15.417Z",
+   "em": "2026-12-14T22:18:18.018Z",
    "ok": true,
    "consultas": 47,
    "falhas": 0,
@@ -2668,8 +2664,9 @@
    "erro": ""
   },
   "google": {
-   "em": "2026-12-14T12:01:48.522Z",
-   "ok": true
+   "em": "2026-12-14T22:18:43.255Z",
+   "ok": false,
+   "erro": "SerpApi: Google Flights hasn't returned any results for this query."
   }
  },
  "vazio": {},
