@@ -2042,14 +2042,14 @@
    "cidade": ""
   },
   "FLN-RIO|2027-01": {
-   "preco": 719,
+   "preco": 782,
    "ida": "2027-01-27",
    "volta": "2027-02-02",
    "de": "FLN",
    "para": "GIG",
    "cia": "G3",
    "escalas": 1,
-   "link": "https://www.aviasales.com/search/FLN2701RIO02021?t=G318010365001801064400000465FLNCGHGIG18015912001801608900000295GIGBSBFLN_4c71605b978d5d8034a0afee6c01d641_10375&search_date=08122026&expected_price_uuid=01a25714-d41f-8040-6b4a-16c66516a0f7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BY948WMA-OrTaWVyd3OM1g&expected_price_source=share&expected_price_currency=brl&expected_price=719",
+   "link": "https://www.aviasales.com/search/FLN2701RIO02021?t=G318010869001801119600000545FLNPOAGIG18015825001801600500000300GIGPOAFLN_6b0d75bada488340a7f10479c4a6c4a2_11244&search_date=15122026&expected_price_uuid=01a27b72-30a6-8040-65cb-d625eb43b912&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BuyutGM7T9iPJj4ftjsS9w&expected_price_source=share&expected_price_currency=brl&expected_price=782",
    "confirmado": false,
    "em": "2026-12-15",
    "cidade": ""
@@ -2091,14 +2091,14 @@
    "fonte": "google"
   },
   "FLN-MCZ|2027-02": {
-   "preco": 1453,
+   "preco": 1455,
    "ida": "2027-02-17",
    "volta": "2027-02-25",
    "de": "FLN",
    "para": "MCZ",
    "cia": "LA",
    "escalas": 2,
-   "link": "https://www.aviasales.com/search/FLN1702MCZ25021?t=LA18028854001802946900001025FLNBSBGRUMCZ18035781001803636300000970MCZBSBCGHFLN_7eb07a6a8afaece04a69ec2bc7a2e2c5_20910&search_date=15122026&expected_price_uuid=01a27948-cb18-8040-21cd-1005e808f1dd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=O46GTf_hkEPBa7i1lL0xzg&expected_price_source=share&expected_price_currency=brl&expected_price=1453",
+   "link": "https://www.aviasales.com/search/FLN1702MCZ25021?t=LA18028854001802946900001025FLNBSBGRUMCZ18035781001803636300000970MCZBSBCGHFLN_7eb07a6a8afaece04a69ec2bc7a2e2c5_20910&search_date=15122026&expected_price_uuid=01a27948-cb18-8040-21cd-1005e808f1dd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=O46GTf_hkEPBa7i1lL0xzg&expected_price_source=share&expected_price_currency=brl&expected_price=1455",
    "confirmado": false,
    "em": "2026-12-15",
    "cidade": ""
@@ -2553,7 +2553,7 @@
  "telegram_ok": true,
  "iniciado": "2026-11-14",
  "atualizado": "2026-12-15",
- "atualizado_em": "2026-12-15T11:50:24.010Z",
+ "atualizado_em": "2026-12-15T22:25:21.020Z",
  "base": {
   "FLN-SHA|2026-12": {
    "media": 12250,
@@ -2658,11 +2658,11 @@
  },
  "google": {
   "mes": "2026-12",
-  "usadas": 63
+  "usadas": 65
  },
  "status": {
   "tp": {
-   "em": "2026-12-15T11:50:00.662Z",
+   "em": "2026-12-15T22:24:49.300Z",
    "ok": true,
    "consultas": 47,
    "falhas": 0,
@@ -2670,7 +2670,7 @@
    "erro": ""
   },
   "google": {
-   "em": "2026-12-15T11:50:24.008Z",
+   "em": "2026-12-15T22:25:21.018Z",
    "ok": false,
    "erro": "SerpApi: Google Flights hasn't returned any results for this query."
   }
