@@ -570,7 +570,7 @@
    "2026-12-13": 1734,
    "2026-12-14": 1734,
    "2026-12-15": 1734,
-   "2026-12-16": 1495
+   "2026-12-16": 1494
   },
   "FLN-SCL|2027-01": {
    "2026-11-15": 1719,
@@ -1951,14 +1951,14 @@
    "fonte": "google"
   },
   "FLN-SCL|2026-12": {
-   "preco": 1495,
+   "preco": 1494,
    "ida": "2026-12-28",
    "volta": "2027-01-10",
    "de": "FLN",
    "para": "SCL",
    "cia": "H2",
    "escalas": 0,
-   "link": "https://www.aviasales.com/search/FLN2812SCL10011?t=H217984676001798481100000225FLNSCL17995625401799574600000201SCLFLN_af88b6d6d89cc582f6550fe22203db3b_21705&search_date=16122026&expected_price_uuid=01a27f7d-5a9b-8040-ab2d-a88610087706&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ewFQhGN9JJcjcqbqzLNgLw&expected_price_source=share&expected_price_currency=brl&expected_price=1495",
+   "link": "https://www.aviasales.com/search/FLN2812SCL10011?t=H217984676001798481100000225FLNSCL17995625401799574600000201SCLFLN_af88b6d6d89cc582f6550fe22203db3b_21705&search_date=16122026&expected_price_uuid=01a27f7d-5a9b-8040-ab2d-a88610087706&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ewFQhGN9JJcjcqbqzLNgLw&expected_price_source=share&expected_price_currency=brl&expected_price=1494",
    "confirmado": false,
    "em": "2026-12-16",
    "cidade": ""
@@ -2563,7 +2563,7 @@
  "telegram_ok": true,
  "iniciado": "2026-11-14",
  "atualizado": "2026-12-16",
- "atualizado_em": "2026-12-16T19:56:07.023Z",
+ "atualizado_em": "2026-12-17T01:47:31.282Z",
  "base": {
   "FLN-SHA|2026-12": {
    "media": 12250,
@@ -2668,11 +2668,11 @@
  },
  "google": {
   "mes": "2026-12",
-  "usadas": 67
+  "usadas": 69
  },
  "status": {
   "tp": {
-   "em": "2026-12-16T19:55:40.526Z",
+   "em": "2026-12-17T01:47:15.859Z",
    "ok": true,
    "consultas": 47,
    "falhas": 0,
@@ -2680,7 +2680,7 @@
    "erro": ""
   },
   "google": {
-   "em": "2026-12-16T19:56:07.021Z",
+   "em": "2026-12-17T01:47:31.280Z",
    "ok": false,
    "erro": "SerpApi: Google Flights hasn't returned any results for this query."
   }
