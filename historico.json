@@ -2304,14 +2304,14 @@
    "fonte": "google"
   },
   "FLN-MCZ|2027-06": {
-   "preco": 1465,
-   "ida": "2027-06-05",
-   "volta": "2027-06-12",
+   "preco": 1650,
+   "ida": "2027-06-12",
+   "volta": "2027-06-20",
    "de": "FLN",
    "para": "MCZ",
-   "cia": "G3",
+   "cia": "LA",
    "escalas": 1,
-   "link": "https://www.aviasales.com/search/FLN0506MCZ12061?t=LA18121731001812217500000740FLNGRUMCZ18127683001812796500000470MCZCNFFLN_6ab2354502b752598bbcdd954e2bc2e3_21159&search_date=12122026&expected_price_uuid=01a26bfa-e1d0-8040-224d-a441cad2f46c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jxiL7-I4QCHZ5sF26SxqEA&expected_price_source=share&expected_price_currency=brl&expected_price=1465",
+   "link": "https://www.aviasales.com/search/FLN1206MCZ20061?t=LA18128109001812841200000505FLNGRUMCZ18134676001813504800000620MCZCGHFLN_bd0956443e407349ec94a345dbcd767e_23967&search_date=16122026&expected_price_uuid=01a280ae-36e9-8031-6272-4331819acc95&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=z_RUsxri5rKp1Vp8FPJ0JQ&expected_price_source=share&expected_price_currency=brl&expected_price=1650",
    "confirmado": false,
    "em": "2026-12-19",
    "cidade": ""
@@ -2585,7 +2585,7 @@
  "telegram_ok": true,
  "iniciado": "2026-11-14",
  "atualizado": "2026-12-19",
- "atualizado_em": "2026-12-19T15:29:03.745Z",
+ "atualizado_em": "2026-12-19T23:52:12.599Z",
  "base": {
   "FLN-SHA|2026-12": {
    "media": 12250,
@@ -2690,11 +2690,11 @@
  },
  "google": {
   "mes": "2026-12",
-  "usadas": 79
+  "usadas": 81
  },
  "status": {
   "tp": {
-   "em": "2026-12-19T15:28:31.946Z",
+   "em": "2026-12-19T23:51:54.261Z",
    "ok": true,
    "consultas": 47,
    "falhas": 0,
@@ -2702,7 +2702,7 @@
    "erro": ""
   },
   "google": {
-   "em": "2026-12-19T15:29:03.743Z",
+   "em": "2026-12-19T23:52:12.598Z",
    "ok": false,
    "erro": "SerpApi: Google Flights hasn't returned any results for this query."
   }
