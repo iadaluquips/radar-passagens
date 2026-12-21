@@ -420,7 +420,8 @@
    "2026-12-01": 1215,
    "2026-12-02": 1215,
    "2026-12-03": 1215,
-   "2026-12-04": 1215
+   "2026-12-04": 1215,
+   "2026-12-20": 1686
   },
   "FLN-MCZ|2027-04": {
    "2026-11-14": 1317,
@@ -1967,16 +1968,16 @@
    "fonte": "google"
   },
   "FLN-MCZ|2027-01": {
-   "preco": 1215,
-   "ida": "2027-01-24",
-   "volta": "2027-01-31",
+   "preco": 1686,
+   "ida": "2027-01-19",
+   "volta": "2027-01-26",
    "de": "FLN",
    "para": "MCZ",
-   "cia": "G3",
+   "cia": "AD",
    "escalas": 1,
-   "link": "https://www.aviasales.com/search/FLN2401MCZ31011?t=G318008193001800838500000320FLNCGHMCZ18013677001801435200001125MCZGRUFLN_25241643766760d3cf6cb3930153b24f_17997&search_date=27112026&expected_price_uuid=01a21f6c-9aa9-8040-656f-2a47b473f28c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aJm5Fu0lSjuoropqMwz_5Q&expected_price_source=share&expected_price_currency=brl&expected_price=1215",
+   "link": "https://www.aviasales.com/search/FLN1901MCZ26011?t=AD18003840001800409500000425FLNVCPMCZ18009303001800963000000545MCZVCPFLN_fa3f0a279a091f0d5e501b3f1e8714de_24801&search_date=20122026&expected_price_uuid=01a2941d-0c0d-8040-290c-a63e11de2899&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8zUlpdHAq_oVp_uyKGCfyg&expected_price_source=share&expected_price_currency=brl&expected_price=1686",
    "confirmado": false,
-   "em": "2026-12-04",
+   "em": "2026-12-20",
    "cidade": ""
   },
   "FLN-MCZ|2027-04": {
@@ -2593,7 +2594,7 @@
  "telegram_ok": true,
  "iniciado": "2026-11-14",
  "atualizado": "2026-12-20",
- "atualizado_em": "2026-12-20T15:42:08.741Z",
+ "atualizado_em": "2026-12-21T00:24:01.628Z",
  "base": {
   "FLN-SHA|2026-12": {
    "media": 12250,
@@ -2698,11 +2699,11 @@
  },
  "google": {
   "mes": "2026-12",
-  "usadas": 83
+  "usadas": 85
  },
  "status": {
   "tp": {
-   "em": "2026-12-20T15:41:41.528Z",
+   "em": "2026-12-21T00:23:39.511Z",
    "ok": true,
    "consultas": 47,
    "falhas": 0,
@@ -2710,7 +2711,7 @@
    "erro": ""
   },
   "google": {
-   "em": "2026-12-20T15:42:08.740Z",
+   "em": "2026-12-21T00:24:01.626Z",
    "ok": false,
    "erro": "SerpApi: Google Flights hasn't returned any results for this query."
   }
@@ -2886,5 +2887,5 @@
    "n": 1
   }
  },
- "resumo": "2026-12-07"
+ "resumo": "2026-12-20"
 }
