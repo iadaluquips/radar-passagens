@@ -98,7 +98,8 @@
    "2026-12-18": 1213,
    "2026-12-19": 1213,
    "2026-12-20": 1213,
-   "2026-12-21": 1213
+   "2026-12-21": 1213,
+   "2026-12-22": 1660
   },
   "FLN-RIO|2027-02": {
    "2026-11-14": 519,
@@ -190,7 +191,8 @@
    "2026-12-18": 608,
    "2026-12-19": 608,
    "2026-12-20": 608,
-   "2026-12-21": 608
+   "2026-12-21": 608,
+   "2026-12-22": 753
   },
   "FLN-RIO|2027-03": {
    "2026-11-14": 519,
@@ -424,7 +426,8 @@
    "2026-12-03": 1215,
    "2026-12-04": 1215,
    "2026-12-20": 1686,
-   "2026-12-21": 1686
+   "2026-12-21": 1686,
+   "2026-12-22": 1686
   },
   "FLN-MCZ|2027-04": {
    "2026-11-14": 1317,
@@ -508,7 +511,8 @@
    "2026-12-18": 1524,
    "2026-12-19": 1524,
    "2026-12-20": 1524,
-   "2026-12-21": 1524
+   "2026-12-21": 1524,
+   "2026-12-22": 1524
   },
   "FLN-SCL|2026-12": {
    "2026-11-15": 1374,
@@ -596,7 +600,8 @@
    "2026-12-18": 1462,
    "2026-12-19": 1462,
    "2026-12-20": 1431,
-   "2026-12-21": 1431
+   "2026-12-21": 1431,
+   "2026-12-22": 1431
   },
   "FLN-SCL|2027-01": {
    "2026-11-15": 1719,
@@ -695,7 +700,8 @@
    "2026-12-18": 1400,
    "2026-12-19": 1400,
    "2026-12-20": 1400,
-   "2026-12-21": 1400
+   "2026-12-21": 1400,
+   "2026-12-22": 1400
   },
   "FLN-SCL|2027-02": {
    "2026-11-15": 1487,
@@ -932,7 +938,8 @@
    "2026-12-18": 1657,
    "2026-12-19": 1657,
    "2026-12-20": 1657,
-   "2026-12-21": 1657
+   "2026-12-21": 1657,
+   "2026-12-22": 1657
   },
   "FLN-SHA|2026-12": {
    "2026-11-15": 13585,
@@ -1051,7 +1058,8 @@
    "2026-12-18": 783,
    "2026-12-19": 783,
    "2026-12-20": 783,
-   "2026-12-21": 783
+   "2026-12-21": 783,
+   "2026-12-22": 783
   },
   "FLN-SHA|2027-01": {
    "2026-11-16": 12324,
@@ -1288,7 +1296,8 @@
    "2026-12-18": 646,
    "2026-12-19": 646,
    "2026-12-20": 646,
-   "2026-12-21": 646
+   "2026-12-21": 646,
+   "2026-12-22": 646
   },
   "FLN-SHA|2027-04": {
    "2026-11-17": 11202,
@@ -1452,7 +1461,8 @@
    "2026-12-18": 1465,
    "2026-12-19": 1465,
    "2026-12-20": 1650,
-   "2026-12-21": 1650
+   "2026-12-21": 1650,
+   "2026-12-22": 1650
   },
   "FLN-SCL|2027-06": {
    "2026-09-22": 2210,
@@ -1724,7 +1734,8 @@
    "2026-11-22": 1527,
    "2026-11-23": 1527,
    "2026-12-20": 1657,
-   "2026-12-21": 1657
+   "2026-12-21": 1657,
+   "2026-12-22": 1657
   },
   "FLN-SCL|2027-08": {
    "2026-09-24": 2211,
@@ -1842,7 +1853,8 @@
    "2026-12-18": 724,
    "2026-12-19": 724,
    "2026-12-20": 724,
-   "2026-12-21": 724
+   "2026-12-21": 724,
+   "2026-12-22": 724
   },
   "FLN-SHA|2027-10": {
    "2026-11-26": 14121
@@ -1936,20 +1948,20 @@
    "escalas": 0,
    "link": "https://www.aviasales.com/search/FLN3012RIO05011?t=G317986605001798665900000090FLNGIG17991702001799176500000105GIGFLN_5deade4211faaa8a578347a1a21c332b_24267&search_date=21122026&expected_price_uuid=01a29a26-81f7-8040-6acb-0205da9ddc5d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y6Vbg1zwTzPWFU3EmeYOuw&expected_price_source=share&expected_price_currency=brl&expected_price=1660",
    "confirmado": false,
-   "em": "2026-12-21",
+   "em": "2026-12-22",
    "cidade": ""
   },
   "FLN-RIO|2027-02": {
-   "preco": 608,
-   "ida": "2027-02-20",
-   "volta": "2027-02-25",
+   "preco": 753,
+   "ida": "2027-02-07",
+   "volta": "2027-02-15",
    "de": "FLN",
    "para": "GIG",
-   "cia": "G3",
+   "cia": "LA",
    "escalas": 0,
-   "link": "https://www.aviasales.com/search/FLN2002RIO25021?t=G318031533001803158700000090FLNGIG18035784001803584100000095GIGFLN_055f26534b1a98e9f41b98942a874013_8755&search_date=15122026&expected_price_uuid=01a27aaa-1b60-8040-a8e0-df100af7e49a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Z9lwOdE0mEr3-lovFttkyw&expected_price_source=share&expected_price_currency=brl&expected_price=608",
+   "link": "https://www.aviasales.com/search/FLN0702RIO15021?t=LA18020229001802028300000090FLNGIG18027291001802775000000765GIGCWBBSBFLN_819a9861f503b2b62adec4e6ce56691c_11074&search_date=18122026&expected_price_uuid=01a28719-0a58-8040-2e7b-9d8e9857eb6c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=XNfo1zKILUwF3kfD-ezzIw&expected_price_source=share&expected_price_currency=brl&expected_price=753",
    "confirmado": false,
-   "em": "2026-12-21",
+   "em": "2026-12-22",
    "cidade": ""
   },
   "FLN-RIO|2027-03": {
@@ -1990,7 +2002,7 @@
    "escalas": 1,
    "link": "https://www.aviasales.com/search/FLN1901MCZ26011?t=AD18003840001800409500000425FLNVCPMCZ18009303001800963000000545MCZVCPFLN_fa3f0a279a091f0d5e501b3f1e8714de_24801&search_date=20122026&expected_price_uuid=01a2941d-0c0d-8040-290c-a63e11de2899&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8zUlpdHAq_oVp_uyKGCfyg&expected_price_source=share&expected_price_currency=brl&expected_price=1686",
    "confirmado": false,
-   "em": "2026-12-21",
+   "em": "2026-12-22",
    "cidade": ""
   },
   "FLN-MCZ|2027-04": {
@@ -2003,7 +2015,7 @@
    "escalas": 2,
    "link": "https://www.aviasales.com/search/FLN1004MCZ17041?t=LA18073569001807398000000685FLNBSBGRUMCZ18079764001807998300000365MCZCGHFLN_daa50cc7d629f8ee87f494734caecd24_22428&search_date=17122026&expected_price_uuid=01a285ba-44a2-8031-2bf7-f015b9c3fc56&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=yFiVUfit09RsupvbmBMgjA&expected_price_source=share&expected_price_currency=brl&expected_price=1524",
    "confirmado": false,
-   "em": "2026-12-21",
+   "em": "2026-12-22",
    "cidade": ""
   },
   "FLN-SCL|2026-12": {
@@ -2016,7 +2028,7 @@
    "escalas": 0,
    "link": "https://www.aviasales.com/search/FLN3012SCL06011?t=JA17986197001798633200000225FLNSCL17992532401799265300000201SCLFLN_bf7e9caf6ffcb2c93b98ad8e18838f38_20783&search_date=16122026&expected_price_uuid=01a27f80-ea2a-8040-acba-1d60fb902a6b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jCrXUU91HtkIs6XNFdhLrg&expected_price_source=share&expected_price_currency=brl&expected_price=1431",
    "confirmado": false,
-   "em": "2026-12-21",
+   "em": "2026-12-22",
    "cidade": ""
   },
   "FLN-SCL|2027-01": {
@@ -2029,7 +2041,7 @@
    "escalas": 0,
    "link": "https://www.aviasales.com/search/FLN0901SCL18011?t=JA17994918001799505300000225FLNSCL18002900401800302100000201SCLFLN_375e7e009dff4a2be7dd46a01c89bd3b_20594&search_date=17122026&expected_price_uuid=01a284b4-e4c1-8030-6c72-2a43b19dae81&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TaleRUXSr7JuYuau7PuFyQ&expected_price_source=share&expected_price_currency=brl&expected_price=1400",
    "confirmado": false,
-   "em": "2026-12-21",
+   "em": "2026-12-22",
    "cidade": ""
   },
   "FLN-SCL|2027-02": {
@@ -2068,7 +2080,7 @@
    "escalas": 0,
    "link": "https://www.aviasales.com/search/FLN1004SCL17041?t=LA18073557001807365900000230FLNSCL18079455001807960800000195SCLFLN_a4d60c5320614abeb69895bb6addc922_24362&search_date=18122026&expected_price_uuid=01a287fb-b9fe-8040-235d-8038651afc25&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wf9pLUFYnTFgDqXWv0VKUA&expected_price_source=share&expected_price_currency=brl&expected_price=1657",
    "confirmado": false,
-   "em": "2026-12-21",
+   "em": "2026-12-22",
    "cidade": ""
   },
   "FLN-SHA|2026-12": {
@@ -2112,7 +2124,7 @@
    "escalas": 1,
    "link": "https://www.aviasales.com/search/FLN2701RIO02021?t=G318010869001801119600000545FLNPOAGIG18015825001801600500000300GIGPOAFLN_6b0d75bada488340a7f10479c4a6c4a2_11244&search_date=15122026&expected_price_uuid=01a27b72-30a6-8040-65cb-d625eb43b912&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BuyutGM7T9iPJj4ftjsS9w&expected_price_source=share&expected_price_currency=brl&expected_price=783",
    "confirmado": false,
-   "em": "2026-12-21",
+   "em": "2026-12-22",
    "cidade": ""
   },
   "FLN-SHA|2027-01": {
@@ -2225,7 +2237,7 @@
    "escalas": 0,
    "link": "https://www.aviasales.com/search/FLN1704RIO24041?t=G318079914001807996800000090FLNGIG18085875001808593500000100GIGFLN_682beef67470786becb6f6905c95f856_9505&search_date=17122026&expected_price_uuid=01a285bc-a6a6-8030-6bb6-496dd60b8e05&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8pXeqK0eOE0RGRuRy4Tv7g&expected_price_source=share&expected_price_currency=brl&expected_price=646",
    "confirmado": false,
-   "em": "2026-12-21",
+   "em": "2026-12-22",
    "cidade": ""
   },
   "FLN-SHA|2027-04": {
@@ -2340,7 +2352,7 @@
    "escalas": 1,
    "link": "https://www.aviasales.com/search/FLN1206MCZ20061?t=LA18128109001812841200000505FLNGRUMCZ18134676001813504800000620MCZCGHFLN_bd0956443e407349ec94a345dbcd767e_23967&search_date=16122026&expected_price_uuid=01a280ae-36e9-8031-6272-4331819acc95&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=z_RUsxri5rKp1Vp8FPJ0JQ&expected_price_source=share&expected_price_currency=brl&expected_price=1650",
    "confirmado": false,
-   "em": "2026-12-21",
+   "em": "2026-12-22",
    "cidade": ""
   },
   "FLN-SCL|2027-06": {
@@ -2468,7 +2480,7 @@
    "escalas": 2,
    "link": "https://www.aviasales.com/search/FLN1008MCZ20081?t=LA18179196001817950200000510FLNBSBGRUMCZ18187419001818769800000465MCZGRUFLN_8b2ecb37053caf0bbf31194758111c9a_24366&search_date=20122026&expected_price_uuid=01a2941c-a1a8-8040-6cd8-78c9cfb85b08&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JOOJdcXFtbJ6uB5NVko7WQ&expected_price_source=share&expected_price_currency=brl&expected_price=1657",
    "confirmado": false,
-   "em": "2026-12-21",
+   "em": "2026-12-22",
    "cidade": ""
   },
   "FLN-SCL|2027-08": {
@@ -2545,7 +2557,7 @@
    "escalas": 0,
    "link": "https://www.aviasales.com/search/FLN1710RIO24101?t=G318238026001823808000000090FLNGIG18243927001824398400000095GIGFLN_93198a9f0482786f73161969615197cf_10586&search_date=18122026&expected_price_uuid=01a289d4-dc06-8031-23d1-e9a53d21bcbc&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=D4aC7dNK8mYqrvUDoi4MqA&expected_price_source=share&expected_price_currency=brl&expected_price=724",
    "confirmado": false,
-   "em": "2026-12-21",
+   "em": "2026-12-22",
    "cidade": ""
   },
   "FLN-SHA|2027-10": {
@@ -2606,8 +2618,8 @@
  "conectado": true,
  "telegram_ok": true,
  "iniciado": "2026-11-14",
- "atualizado": "2026-12-21",
- "atualizado_em": "2026-12-22T02:40:57.392Z",
+ "atualizado": "2026-12-22",
+ "atualizado_em": "2026-12-22T17:34:09.031Z",
  "base": {
   "FLN-SHA|2026-12": {
    "media": 12250,
@@ -2712,19 +2724,19 @@
  },
  "google": {
   "mes": "2026-12",
-  "usadas": 89
+  "usadas": 91
  },
  "status": {
   "tp": {
-   "em": "2026-12-22T02:40:34.727Z",
+   "em": "2026-12-22T17:33:54.264Z",
    "ok": true,
    "consultas": 47,
    "falhas": 0,
-   "precos": 13,
+   "precos": 12,
    "erro": ""
   },
   "google": {
-   "em": "2026-12-22T02:40:57.391Z",
+   "em": "2026-12-22T17:34:09.029Z",
    "ok": false,
    "erro": "SerpApi: Google Flights hasn't returned any results for this query."
   }
