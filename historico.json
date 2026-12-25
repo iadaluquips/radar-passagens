@@ -712,7 +712,7 @@
    "2026-12-21": 1400,
    "2026-12-22": 1400,
    "2026-12-23": 1400,
-   "2026-12-24": 1652
+   "2026-12-24": 1614
   },
   "FLN-SCL|2027-02": {
    "2026-11-15": 1487,
@@ -2054,14 +2054,14 @@
    "cidade": ""
   },
   "FLN-SCL|2027-01": {
-   "preco": 1652,
+   "preco": 1614,
    "ida": "2027-01-02",
    "volta": "2027-01-10",
    "de": "FLN",
    "para": "SCL",
-   "cia": "JA",
+   "cia": "H2",
    "escalas": 0,
-   "link": "https://www.aviasales.com/search/FLN0201SCL10011?t=JA17989233001798936800000225FLNSCL17995797001799591400000195SCLFLN_e5c6da34d2b155f71225996950274407_24144&search_date=21122026&expected_price_uuid=01a29ae8-c208-8030-6ea9-79950159881e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=X6uJMrzfOXQrw_1cQh5C8Q&expected_price_source=share&expected_price_currency=brl&expected_price=1652",
+   "link": "https://www.aviasales.com/search/FLN0201SCL10011?t=H217989242001798937400000220FLNSCL17995590001799570700000195SCLFLN_75951265380fc52e60e29a7f78599530_23426&search_date=24122026&expected_price_uuid=01a2aa5c-c45e-8030-2bb9-1bf6da0278b3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=-HAGYZrPB549jERnCINcRg&expected_price_source=share&expected_price_currency=brl&expected_price=1614",
    "confirmado": false,
    "em": "2026-12-24",
    "cidade": ""
@@ -2641,7 +2641,7 @@
  "telegram_ok": true,
  "iniciado": "2026-11-14",
  "atualizado": "2026-12-24",
- "atualizado_em": "2026-12-24T17:16:25.321Z",
+ "atualizado_em": "2026-12-25T01:19:08.541Z",
  "base": {
   "FLN-SHA|2026-12": {
    "media": 12250,
@@ -2746,19 +2746,19 @@
  },
  "google": {
   "mes": "2026-12",
-  "usadas": 99
+  "usadas": 101
  },
  "status": {
   "tp": {
-   "em": "2026-12-24T17:16:02.839Z",
+   "em": "2026-12-25T01:18:51.730Z",
    "ok": true,
    "consultas": 47,
    "falhas": 0,
-   "precos": 10,
+   "precos": 8,
    "erro": ""
   },
   "google": {
-   "em": "2026-12-24T17:16:25.319Z",
+   "em": "2026-12-25T01:19:08.540Z",
    "ok": false,
    "erro": "SerpApi: Google Flights hasn't returned any results for this query."
   }
