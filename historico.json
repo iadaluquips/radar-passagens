@@ -1825,7 +1825,8 @@
    "2026-11-21": 2187,
    "2026-11-22": 2187,
    "2026-11-23": 2187,
-   "2026-11-24": 2216
+   "2026-11-24": 2216,
+   "2026-12-25": 2175
   },
   "FLN-RIO|2027-09": {
    "2026-11-24": 535
@@ -2512,22 +2513,17 @@
    "cidade": ""
   },
   "FLN-SCL|2027-08": {
-   "preco": 2216,
-   "ida": "2027-08-17",
+   "preco": 2175,
+   "ida": "2027-08-20",
    "volta": "2027-08-27",
    "de": "FLN",
    "para": "SCL",
-   "cia": "",
-   "ciaNome": "LATAM",
-   "escalas": 0,
-   "link": null,
-   "confirmado": true,
-   "faixa": [
-    1450,
-    2000
-   ],
-   "em": "2026-11-24",
-   "fonte": "google"
+   "cia": "G3",
+   "escalas": 2,
+   "link": "https://www.aviasales.com/search/FLN2008SCL27081?t=G318187914001818836700000815FLNGIGAEPSCL18193581001819407600000765SCLAEPGIGFLN_18e3db57214c6d7272a7f5e5e54be02d_31574&search_date=25122026&expected_price_uuid=01a2af4b-8f48-8040-a351-f60495045fee&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TDRxJuDhdhE6pO93cSBjjw&expected_price_source=share&expected_price_currency=brl&expected_price=2175",
+   "confirmado": false,
+   "em": "2026-12-25",
+   "cidade": ""
   },
   "FLN-RIO|2027-09": {
    "preco": 535,
@@ -2647,7 +2643,7 @@
  "telegram_ok": true,
  "iniciado": "2026-11-14",
  "atualizado": "2026-12-25",
- "atualizado_em": "2026-12-25T17:15:02.047Z",
+ "atualizado_em": "2026-12-26T01:09:56.164Z",
  "base": {
   "FLN-SHA|2026-12": {
    "media": 12250,
@@ -2752,19 +2748,19 @@
  },
  "google": {
   "mes": "2026-12",
-  "usadas": 103
+  "usadas": 105
  },
  "status": {
   "tp": {
-   "em": "2026-12-25T17:14:22.348Z",
+   "em": "2026-12-26T01:08:39.880Z",
    "ok": true,
    "consultas": 47,
    "falhas": 0,
-   "precos": 6,
+   "precos": 7,
    "erro": ""
   },
   "google": {
-   "em": "2026-12-25T17:15:02.046Z",
+   "em": "2026-12-26T01:09:56.162Z",
    "ok": false,
    "erro": "SerpApi: Google Flights hasn't returned any results for this query."
   }
