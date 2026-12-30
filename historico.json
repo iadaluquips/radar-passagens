@@ -1319,7 +1319,8 @@
    "2026-11-22": 2373,
    "2026-11-23": 2373,
    "2026-11-24": 2373,
-   "2026-11-25": 2117
+   "2026-11-25": 2117,
+   "2026-12-29": 2114
   },
   "FLN-RIO|2027-04": {
    "2026-11-17": 541,
@@ -2278,19 +2279,17 @@
    "fonte": "google"
   },
   "FLN-SCL|2027-09": {
-   "preco": 2117,
-   "ida": "2027-09-14",
-   "volta": "2027-09-24",
+   "preco": 2114,
+   "ida": "2027-09-06",
+   "volta": "2027-09-11",
    "de": "FLN",
    "para": "SCL",
-   "cia": "",
-   "ciaNome": "Sky Airline",
+   "cia": "LA",
    "escalas": 0,
-   "link": null,
-   "confirmado": true,
-   "faixa": null,
-   "em": "2026-11-25",
-   "fonte": "google"
+   "link": "https://www.aviasales.com/search/FLN0609SCL11091?t=LA18202539001820267700000230FLNSCL18206712001820682900000195SCLFLN_649743a1619f7770ac0cf9cf33ac10ed_30513&search_date=29122026&expected_price_uuid=01a2c3cb-edbc-8040-a789-77976a46f70d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1esIaFv-d_gp0i-v6wwTfQ&expected_price_source=share&expected_price_currency=brl&expected_price=2114",
+   "confirmado": false,
+   "em": "2026-12-29",
+   "cidade": ""
   },
   "FLN-RIO|2027-04": {
    "preco": 646,
@@ -2670,7 +2669,7 @@
  "telegram_ok": true,
  "iniciado": "2026-11-14",
  "atualizado": "2026-12-29",
- "atualizado_em": "2026-12-29T17:59:49.720Z",
+ "atualizado_em": "2026-12-30T01:53:17.361Z",
  "base": {
   "FLN-SHA|2026-12": {
    "media": 12250,
@@ -2775,19 +2774,19 @@
  },
  "google": {
   "mes": "2026-12",
-  "usadas": 119
+  "usadas": 121
  },
  "status": {
   "tp": {
-   "em": "2026-12-29T17:59:15.749Z",
+   "em": "2026-12-30T01:52:41.873Z",
    "ok": true,
    "consultas": 47,
    "falhas": 0,
-   "precos": 10,
+   "precos": 11,
    "erro": ""
   },
   "google": {
-   "em": "2026-12-29T17:59:49.719Z",
+   "em": "2026-12-30T01:53:17.359Z",
    "ok": false,
    "erro": "SerpApi: Google Flights hasn't returned any results for this query."
   }
