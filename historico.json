@@ -727,7 +727,7 @@
    "2026-12-27": 1614,
    "2026-12-28": 1976,
    "2026-12-29": 1976,
-   "2026-12-30": 1976
+   "2026-12-30": 1770
   },
   "FLN-SCL|2027-02": {
    "2026-11-15": 1487,
@@ -2108,14 +2108,14 @@
    "cidade": ""
   },
   "FLN-SCL|2027-01": {
-   "preco": 1976,
+   "preco": 1770,
    "ida": "2027-01-02",
    "volta": "2027-01-10",
    "de": "FLN",
    "para": "SCL",
    "cia": "JA",
    "escalas": 0,
-   "link": "https://www.aviasales.com/search/FLN0201SCL10011?t=JA17988783001798891800000225FLNSCL17995797001799591400000195SCLFLN_0830a76048eec0e12c41dedede63603a_28705&search_date=27122026&expected_price_uuid=01a2b9da-2bdb-8030-61bd-3af6f64ecce5&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Px9C6ZHXO40zx2uR35uejQ&expected_price_source=share&expected_price_currency=brl&expected_price=1976",
+   "link": "https://www.aviasales.com/search/FLN0201SCL10011?t=JA17988783001798891800000225FLNSCL17995625401799574600000201SCLFLN_216d321900b9d085591b8697b2ce54f8_25700&search_date=30122026&expected_price_uuid=01a2c93a-c1b3-8030-e571-da6198ab4729&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=yfm7UtAmVWHgkbby-ne0Qw&expected_price_source=share&expected_price_currency=brl&expected_price=1770",
    "confirmado": false,
    "em": "2026-12-30",
    "cidade": ""
@@ -2679,7 +2679,7 @@
  "telegram_ok": true,
  "iniciado": "2026-11-14",
  "atualizado": "2026-12-30",
- "atualizado_em": "2026-12-30T21:56:58.150Z",
+ "atualizado_em": "2026-12-31T01:42:55.066Z",
  "base": {
   "FLN-SHA|2026-12": {
    "media": 12250,
@@ -2784,11 +2784,11 @@
  },
  "google": {
   "mes": "2026-12",
-  "usadas": 123
+  "usadas": 125
  },
  "status": {
   "tp": {
-   "em": "2026-12-30T21:56:44.599Z",
+   "em": "2026-12-31T01:42:40.763Z",
    "ok": true,
    "consultas": 47,
    "falhas": 0,
@@ -2796,7 +2796,7 @@
    "erro": ""
   },
   "google": {
-   "em": "2026-12-30T21:56:58.148Z",
+   "em": "2026-12-31T01:42:55.065Z",
    "ok": false,
    "erro": "SerpApi: Google Flights hasn't returned any results for this query."
   }
