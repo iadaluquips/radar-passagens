@@ -2435,7 +2435,7 @@
  "telegram_ok": true,
  "iniciado": "2026-11-14",
  "atualizado": "2027-01-01",
- "atualizado_em": "2027-01-01T18:14:08.563Z",
+ "atualizado_em": "2027-01-02T01:59:06.821Z",
  "base": {
   "FLN-SHA|2027-01": {
    "media": 11500,
@@ -2538,11 +2538,11 @@
  "descartado": {},
  "google": {
   "mes": "2027-01",
-  "usadas": 2
+  "usadas": 4
  },
  "status": {
   "tp": {
-   "em": "2027-01-01T18:13:52.530Z",
+   "em": "2027-01-02T01:58:51.687Z",
    "ok": true,
    "consultas": 46,
    "falhas": 0,
@@ -2550,7 +2550,7 @@
    "erro": ""
   },
   "google": {
-   "em": "2027-01-01T18:14:08.562Z",
+   "em": "2027-01-02T01:59:06.820Z",
    "ok": false,
    "erro": "SerpApi: Google Flights hasn't returned any results for this query."
   }
